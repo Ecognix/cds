@@ -87,7 +87,7 @@ export function Footer() {
       <div className="wrap">
         <div className="footer-top">
           <div className="footer-about">
-            <Brand footer light />
+            <Brand footer />
             <p>
               Integrated architectural master planning, contemporary exterior facades, and turnkey interior environments engineered for longevity and bold distinction.
             </p>

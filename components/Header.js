@@ -49,7 +49,7 @@ export default function Header() {
     <>
       <header className={`header ${open ? "menu-open" : ""}`}>
         <div className="wrap header-inner">
-          <Brand light={open} />
+          <Brand />
           <nav className="desktop-nav" aria-label="Main navigation">
             <Link href="/studio">The studio</Link>
             <Link href="/projects">Selected projects</Link>
