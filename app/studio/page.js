@@ -77,6 +77,7 @@ export default function Studio() {
               <span>PROJECTS ENGINEERED ACROSS ASSAM & REGION</span>
             </div>
           </div>
+          <p className="swipe-hint">Swipe to explore</p>
           <div className="designer-copy">
             <p className="eyebrow">
               <span />
