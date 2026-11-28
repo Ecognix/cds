@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" fill="none">
+  <!-- Creative Design Studios Vector Logo -->
+  <g transform="translate(15, 10)">
+    <!-- Outer Black Dynamic Spiral Diamond -->
+    <path d="M40 90 L95 35 L150 90 L95 145 L40 90" stroke="#121413" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="20" y1="110" x2="115" y2="15" stroke="#121413" stroke-width="6" stroke-linecap="round"/>
+    <line x1="170" y1="70" x2="75" y2="165" stroke="#121413" stroke-width="6" stroke-linecap="round"/>
+    
+    <!-- Inner Lime Green Accent Diamond -->
+    <path d="M55 90 L95 50 L135 90 L95 130 L65 100" stroke="#82c92e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- CREATIVE Text -->
+  <g transform="translate(205, 30)">
+    <!-- C [ -->
+    <path d="M22 15 L5 15 L5 55 L22 55" stroke="#121413" stroke-width="6" stroke-linecap="square" fill="none"/>
+    <!-- R -->
+    <path d="M42 55 L42 15 L62 15 C72 15 78 21 78 28 C78 35 72 40 62 40 L42 40 M60 40 L78 55" stroke="#121413" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="round" fill="none"/>
+    <!-- E -->
+    <line x1="98" y1="15" x2="128" y2="15" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+    <line x1="98" y1="35" x2="122" y2="35" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+    <line x1="98" y1="55" x2="128" y2="55" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+    <!-- A (/\ with no bar or angled bar) -->
+    <path d="M142 55 L165 15 L188 55" stroke="#121413" stroke-width="5.5" stroke-linecap="square" fill="none"/>
+    <!-- T -->
+    <line x1="202" y1="15" x2="236" y2="15" stroke="#121413" stroke-width="5.5" stroke-linecap="square"/>
+    <line x1="219" y1="15" x2="219" y2="55" stroke="#121413" stroke-width="5.5" stroke-linecap="square"/>
+    <!-- I -->
+    <line x1="254" y1="15" x2="254" y2="55" stroke="#121413" stroke-width="6" stroke-linecap="square"/>
+    <!-- V -->
+    <path d="M272 15 L292 55 L312 15" stroke="#121413" stroke-width="5.5" stroke-linecap="square" fill="none"/>
+    <!-- E -->
+    <line x1="330" y1="15" x2="360" y2="15" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+    <line x1="330" y1="35" x2="354" y2="35" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+    <line x1="330" y1="55" x2="360" y2="55" stroke="#121413" stroke-width="5" stroke-linecap="square"/>
+  </g>
+
+  <!-- DESIGN STUDIOS Subtitle -->
+  <text x="210" y="125" font-family="'Times New Roman', 'Playfair Display', Georgia, serif" font-size="28" font-weight="600" letter-spacing="0.32em" fill="#121413">DESIGN STUDIOS</text>
+  
+  <!-- Architectural & Interior Tagline -->
+  <text x="212" y="152" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="0.28em" fill="#6ba824">ARCHITECTURE · EXTERIORS · INTERIORS</text>
+</svg>
